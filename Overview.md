@@ -1,5 +1,5 @@
 The Holojam Unity SDK provides a comprehensive–
-* Operates alongside and on top of existing device-specific VR SDKs
+* Operates alongside and on top of existing VR/AR SDKs
 * No need to use another networking solution–the Holojam network stack, while specialized for virtual reality, is very capable otherwise
 * Scale up to as many users as you want in a **single** project
 
