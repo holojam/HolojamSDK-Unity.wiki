@@ -13,7 +13,7 @@ The Holojam Unity SDK provides a comprehensive–
 * Quickly add new Actors with our provided template and synchronize them with Holojam Relay at the click of a button
 * No need to learn complex networking
 
-–solution for managing and developing for multiple VR users, regardless of the hardware (HMDs) being used. It allows developers to treat users generically without having to worry about custom setups per-player. Furthermore, it integrates with the Holojam network stack, enabling highly-flexible, fast, and low-latency communication. By pairing the Holojam messaging protocol with the adaptive Unity component, `Holojam.Controller`, content creators can:
+-solution for creating accurate same-location multiplayer experiences, regardless of the hardware (HMDs, phones) being used. It allows developers to treat users generically without having to worry about custom setups per-player. Furthermore, it integrates with the Holojam network stack, enabling highly-flexible and low-latency communication. By pairing the Holojam messaging protocol with the adaptive Unity component, `Holojam.Controller`, content creators can:
 * Define network objects (variable fields) on the fly
 * Push dynamic (modifiable at runtime) events and notifications throughout the network
 * Synchronize data across multiple "headless" clients
