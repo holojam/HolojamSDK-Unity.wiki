@@ -84,4 +84,4 @@ Unless you did the room setup exactly the same on both Vive machines, the player
 
 With both builds and the Unity editor running, select the `HolojamViveModule` object and set 'Can Calibrate' under the `Vive Calibrator` component to **true**.
 
-Now, inside each Vive, connect a single controller. Take both controllers, hold them in the same place, and press the grip buttons. The Vives are now calibrated to the same shared space. For now, you will have to do this every time you restart the builds.
+Now, inside each Vive, connect a single controller. Take both controllers, hold them in the same place, and press the grip buttons. The Vives are now calibrated to the same shared space.
