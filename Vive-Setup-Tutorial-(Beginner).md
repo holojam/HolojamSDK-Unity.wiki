@@ -22,7 +22,7 @@ _For the purposes of this tutorial, I will assume you are using one of the Vive 
 Install the Holojam Unity SDK (see the readme) in a new Unity project, along with the SteamVR plugin. Go ahead and open the demo scene (_Holojam -> Demo -> Scenes -> Demo_). You will see:
 
 - The `Holojam` prefab
-- Two players (`ActorController1` and `ActorController2`)
+- Two players (`Player1` and `Player2`)
 
 The Holojam prefab always needs to be in the scene when using the Holojam SDK. It contains multiple components and provides useful status information:
 - At all times, it displays a list of all the Actors (players) in the scene.
@@ -76,7 +76,7 @@ On both machines, set the `RelayIP` option in the configuration file to the IP a
 
 Now we're going to test both builds by using the Unity editor as a spectator. On the `HolojamViveModule` object under the `Vive Build Toggler` component, set 'Master Client Build' to true. This will disable the CameraRig prefab so we can spectate in the editor, and allow another build to run on the same machine alongside the editor.
 
-Run both builds, one on each machine. Press play in the editor. If everything is working, you should see packets routing through the Holojam Relay application and two player heads being synchronized in the scene via the `Actor Avatar` objects. `ActorController1` and `ActorController2` should both be tracked.
+Run both builds, one on each machine. Press play in the editor. If everything is working, you should see packets routing through the Holojam Relay application and two player heads being synchronized in the scene via the `Actor Avatar` objects. `Player1` and `Player2` should both be tracked.
 
 ### Vive room calibration
 
@@ -84,4 +84,4 @@ Unless you did the room setup exactly the same on both Vive machines, the player
 
 With both builds and the Unity editor running, select the `HolojamViveModule` object and set 'Can Calibrate' under the `Vive Calibrator` component to **true**.
 
-Now, inside each Vive, connect a single controller. Take both controllers, hold them in the same place, and press the grip buttons. The Vives are now calibrated to the same shared space.
+Now, inside each Vive, connect a single controller. Take both controllers, hold them in the same place, and press the grip buttons. The Vives are now calibrated to the same shared space. For now, you will have to do this every time you restart the builds.
