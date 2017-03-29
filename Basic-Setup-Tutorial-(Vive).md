@@ -8,14 +8,12 @@ You will need two Vive-ready Windows machines. Additionally, you will need a rou
 
 ### Network Setup
 
-For optimal performance, we recommend broadcasting over 5Ghz. Registering each PC individually on the network (giving each PC a static IP address) makes it easy to remember IP addresses later and won't break configurations down the road.
-
-If you're working with backpack Vives, connect wirelessly. Otherwise, wiring the machines to the router with ethernet cables is preferred.
+For optimal performance, we recommend broadcasting over 5Ghz. If you're working with backpack Vives, connect wirelessly. Otherwise, wiring the machines to the router with ethernet cables is preferred.
 
 If you run into problems:
-- Disable any firewalls on this network, or anti-virus software.
+- Disable firewalls and anti-virus software on this network.
 - Make this network your only connection.
-- Restart your machine.
+- Turn off any other apps running on this network.
 
 # Getting Started
 
@@ -43,11 +41,10 @@ We recommend you set 'Run In Background' in the Unity editor player settings to 
 
 ### Integrating Your Vive
 
-Let's get your Vive connected. First, drag in the `[CameraRig]` prefab from the SteamVR plugin into the demo scene. We recommend setting the 'Size' option (Under the `Steam VR_Play Area` component) to 'Calibrated'.
+Let's get your Vive connected. First, drag in the `[CameraRig]` prefab from the SteamVR plugin into the demo scene.
 
 Click on the `HolojamViveModule` object in the scene.
 - Under the `ViveModule` component, drag the `[CameraRig]` object to the 'Camera Rig' field.
-- Under `Vive Calibrator`, drag the `[CameraRig]` object to the 'Centroid' field.
 
 Finally, click the 'Configure' button under the `ViveModule` component. If you've done everything right so far, you should see the following message logged in the console:
 `Holojam.Vive.ViveModule: Configure successful!`
@@ -62,7 +59,7 @@ Click on the `Holojam` object in the scene. Under the `Client` component, you sh
 
 ### Vive Room Setup
 
-Do your room setups for both Vives as normal. However, make sure that the arrow overlaying the room in the last stage of the setup is **pointing in the same direction** for both machines.
+We're currently in the process of integrating our automatic Vive calibration tool into the SDK. Once integrated, each Vive will automatically position and orient itself in the physical space. For now, do your room setups for both Vives as similarly as possible. Make sure that the arrow overlaying the room in the last stage of the setup is **pointing in the same direction** for both machines.
 
 ### Putting it All Together
 
@@ -85,11 +82,3 @@ On both machines, set the `RelayIP` option in the configuration file to the IP a
 Now we're going to test both builds by using the Unity editor as a spectator. On the `HolojamViveModule` object under the `Vive Build Toggler` component, set 'Master Client Build' to true. This will disable the `[CameraRig]` prefab so we can spectate in the editor, and allow another build to run on the same machine alongside the editor.
 
 Run both builds, one on each machine. Press play in the editor. If everything is working, you should see packets routing through the Holojam Relay application and two player heads being synchronized in the scene via the `Actor Avatar` objects. `Player1` and `Player2` should both be tracked.
-
-### Vive Room Calibration
-
-Unless you did the room setup exactly the same on both Vive machines, the player positions are probably a little bit off. You can correct this using Holojam's Vive calibration tool.
-
-With both builds and the Unity editor running, select the `HolojamViveModule` object and set 'Can Calibrate' under the `Vive Calibrator` component to **true**.
-
-Now, inside each Vive, connect a single controller. Take both controllers, hold them in the same place, and press the grip buttons. The Vives are now calibrated to the same shared space.
