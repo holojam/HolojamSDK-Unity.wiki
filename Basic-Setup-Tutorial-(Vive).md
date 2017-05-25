@@ -4,7 +4,7 @@ This tutorial covers an installation of Holojam from start to finish, using Holo
 
 ### Required Hardware
 
-You will need two Vive-ready Windows machines. Additionally, you will need a router. Holojam has been tested on a variety of devices, however at the moment we only officially support [this model](www.goo.gl/ED8emb).
+You will need two Vive-ready Windows machines. Additionally, you will need a router. Holojam has been tested on a variety of devices, however at the moment we only officially support [this model](https://www.goo.gl/ED8emb).
 
 ### Network Setup
 
